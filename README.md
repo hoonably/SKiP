@@ -1,6 +1,6 @@
 # SKiP - SVM with K-nearest neighbor and Probabilistic weighting
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-SKiP-0969DA?style=for-the-badge)](https://jeonghoonpark.com/skip/)
+<a href="https://jeonghoonpark.com/skip/"><img src="https://raw.githubusercontent.com/hoonably/coursework/main/docs/projects/project-page-button.png" width="162" height="42" alt="Project Page"></a>
 
 **🤝 Contributors** 
 - Jeonghoon Park · [@hoonably](https://github.com/hoonably)
